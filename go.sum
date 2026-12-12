@@ -1,4 +1,4 @@
 github.com/go-avkit/bitstream v0.4.0 h1:cpPNgKWeAjEpTzjORXPH4Advu2BdtCBHloQXSwgl+pk=
 github.com/go-avkit/bitstream v0.4.0/go.mod h1:aA50I8nXKyJu6ElfTHM957BRrx5JjgSYUxs++n5VM8o=
-github.com/go-videodsp/kernels v0.25.0 h1:vXHqqShm+MDgwGG+eI2rXFK07l9T9x1yn90HDRZ8ByY=
-github.com/go-videodsp/kernels v0.25.0/go.mod h1:+nQCn5NvYhjT8DtUqSplgir5dB4D66rqiGd8R3fimBE=
+github.com/go-videodsp/kernels v0.28.0 h1:+n7OYKRCCHqm5hHSzmGWQpUZWXYmvUUXuGicSWgk8eA=
+github.com/go-videodsp/kernels v0.28.0/go.mod h1:+nQCn5NvYhjT8DtUqSplgir5dB4D66rqiGd8R3fimBE=
